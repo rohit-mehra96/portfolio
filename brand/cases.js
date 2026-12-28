@@ -246,7 +246,7 @@ const cases=[
         "img": "assets/campus-campaign.jpg",
         "caption": "Campus campaign key visual: Sonam Bajwa and King",
         "remote": "https://pimwp.s3-accelerate.amazonaws.com/2023/11/Campus-Activewear-Unveils-Brand-films-for-Move-with-Swag-Campaign-Feat...-scaled.jpg",
-        "link": "https://www.passionateinmarketing.com/campus-activewear-unveils-brand-films-for-move-with-swag-campaign-featuring-king-and-sonam-bajwa-2/"
+        "link": "https://www.medianews4u.com/campus-activewear-gets-the-swag-right-with-king-and-sonam-bajwa/"
       }
     ]
   },
@@ -309,8 +309,8 @@ const cases=[
         "https://www.euronews.com/2022/09/06/matrimony-com-apps"
       ],
       [
-        "Public product visuals",
-        "https://www.adjust.com/blog/pride-app-trends/"
+        "RainbowLuv launch announcement",
+        "https://globalprimenews.com/2022/09/05/matrimony-com-launches-rainbowluv-matchmaking-app-for-lgbtqia-community-to-help-them-find-a-meaningful-relationship/"
       ]
     ],
     "remote": "https://img.etimg.com/photo/94051042/94051042.jpg?imgsize=42156"
@@ -357,7 +357,7 @@ const cases=[
         "img": "assets/tata-muesli.jpg",
         "remote": "https://www.soulfull.co.in/cdn/shop/files/Product_Banner_Muesli-new_420x.jpg?v=1686075662",
         "caption": "Tata Soulfull Millet Muesli · official product banner",
-        "link": "https://www.soulfull.co.in/"
+        "link": "https://www.tataconsumer.com/brands/foods/tatasoulfull"
       }
     ]
   },
